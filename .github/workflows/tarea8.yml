@@ -1,0 +1,7 @@
+on: push
+jobs:
+  build-node:
+    runs-on: ubuntu-latest
+    container: postgres
+    steps:
+      - run: echo "Postgres es mejor que Dgraph :)"
